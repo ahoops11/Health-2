@@ -1,0 +1,146 @@
+.navbar ul{
+  list-style-type: none;
+  background-color: black;
+  padding: 0px;
+  margin: 0px;
+  overflow: hidden;
+  }
+  .navbar a{
+      color: white;
+      text-decoration: none;
+      padding: 30px;
+      display: block;
+      text-align: center;
+      margin-left: 350px;
+      font-size: 30px;
+  }
+  .navbar a:hover{
+      background-color: rgb(87, 83, 83);
+  }
+  .navbar li{
+      float: left;
+      font-family: Arial, Helvetica, sans-serif;
+  }
+
+h2{
+    font-size: 25px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+body{
+  background-color: blanchedalmond;
+}
+.img-class img{
+  margin-left: 650px;
+  border: 4px solid black;
+  margin-top: 20px;
+}
+.hr-font h1{
+  text-shadow: 2px 2px 5px blanchedalmond;
+  background-color: black;
+  color: white;
+  border-radius: 20px;
+  margin-left: 700px;
+  margin-right: 700px;
+  padding: 20px;
+  text-align: center;
+  font-size: 50px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+h1{
+  text-align: center;
+  font-size: 50px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.about-class{
+  background-color: black;
+  margin-left: 500px;
+  margin-right: 500px;
+  border-radius: 5px;
+  padding-bottom: 30px;
+  padding-left: 10px;
+}
+.about-class h2{
+  font-size: 50px;
+}
+
+.about-class p{
+  line-height: 2;
+  font-size: 20px;
+}
+p{
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+}
+.one img{
+  width: 300px;
+  float: right;
+  border: 4px solid black;
+  border-radius: 10px;
+  }
+
+
+  
+  .solution-class{
+      margin-top: 100px;
+      margin-left: 600px;
+      margin-right: 600px;
+      background-color: black;
+      color: aliceblue;
+      border-radius: 5px;
+      padding-left: 10px;
+      padding-right: 5px;
+
+  }
+  .solution-class p{
+      line-height: 2;
+      color: rgb(255, 255, 255);
+  
+  }
+
+.conclusion-class{
+  margin-top: 100px;
+      margin-left: 600px;
+      margin-right: 600px;
+      background-color: black;
+      color: aliceblue;
+      border-radius: 5px;
+      padding-left: 10px;
+      padding-right: 5px;
+      
+
+}
+.conclusion-class p{
+  line-height: 2;
+}
+
+.conclusion-class h2{
+  font-size: 50px;
+}
+
+.box-model{
+  margin-top: 50px;
+  margin-left: 600px;
+  margin-right: 600px;
+  background-color: black;
+  color: aliceblue;
+  border-radius: 5px;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-bottom: 10px;
+  overflow: auto;
+}
+.box-model img{
+  width: 300px;
+  margin-left: 40px;
+  border: 5px solid rgb(255, 255, 255);
+  float: right;
+  border-radius: 5px;
+}
+.box-model h2{
+  font-size: 50px;
+}
+
+
